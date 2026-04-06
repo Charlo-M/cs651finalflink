@@ -1,0 +1,5 @@
+Failed to import GCSFileSystem; loading of this filesystem will be skipped. Error details: cannot import name 'storage' from 'google.cloud' (unknown location)
+========================================================================
+Running Flink pipeline | input=crimes_replay_ooo.csv | window=1h | watermark=30m | spatial=district | parallelism=1
+========================================================================
+Finished. Results written to /Users/sponge/Downloads/flink_crime_project_rewrite/results/win1h_wm30_dist

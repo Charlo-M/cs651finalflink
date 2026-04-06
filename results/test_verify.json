@@ -1,0 +1,18 @@
+{
+  "window_hours": 6,
+  "spatial_col": "district",
+  "union_rows": 4,
+  "reference_rows": 4,
+  "flink_rows": 4,
+  "exact_match_rate": 0.75,
+  "within_tolerance_rate": 0.75,
+  "missing_group_rate": 0.0,
+  "extra_group_rate": 0.0,
+  "max_abs_diff": 1,
+  "mean_abs_diff": 0.25,
+  "reference_total_incidents": 8,
+  "flink_total_incidents": 7,
+  "capture_rate": 0.875,
+  "tolerance_pct": 0.05,
+  "passed": false
+}
