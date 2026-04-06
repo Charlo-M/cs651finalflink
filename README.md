@@ -11,7 +11,12 @@ All scripts are under src/
 From the project root:
 
 ```bash
-python src/preprocess.py --download --limit 200000 --start-year 2020 --end-year 2023 --late-fraction 0.15 --max-delay-minutes 180
+python src/preprocess.py \
+  --download \
+  --year 2024 \
+  --per-month-limit 100000 \
+  --late-fraction 0.15 \
+  --max-delay-minutes 180
 python src/experiments.py --input data/crimes_replay_ooo.csv
 python src/visualize.py
 ```
